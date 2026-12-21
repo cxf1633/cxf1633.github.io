@@ -43,3 +43,9 @@ footer{padding:25px 0;border-top:1px solid var(--line);color:var(--gray);font-si
 #controls{gap:10px;font-size:12px;flex-wrap:wrap;padding:14px 3px}
 #paints{gap:7px}#paints button{width:23px;height:23px}
 }
+.contact{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:32px 0 0;background:#eff4ff;padding:24px 7%;border-radius:20px}
+.contact img{display:block;border-radius:12px;max-width:100%;height:auto}
+.contact small,.contact a{color:var(--blue);font-size:14px;font-weight:600}
+.contact h3{font-size:26px;margin:6px 0}
+.contact p{line-height:1.85;margin:10px 0 18px}
+@media(max-width:640px){.contact{flex-direction:column;text-align:center;padding:24px 12px;font-size:15px}}
